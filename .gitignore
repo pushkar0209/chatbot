@@ -1,0 +1,11 @@
+node_modules
+__pycache__
+.env
+.venv
+dist
+.DS_Store
+.vscode
+coverage
+build
+*.py[cod]
+*$py.class

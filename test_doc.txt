@@ -1,0 +1,14 @@
+Intelligent Chatbot Project Documentation
+
+1. Overview
+This is a test document for the Domain Specific Chatbot verification.
+The project uses FastAPI, React, and LangChain.
+
+2. Features
+- PDF/TXT Ingestion
+- Vector Search with FAISS
+- RAG Generation with GPT-3.5
+
+3. Contact
+Developer: Antigravity
+Email: ai@example.com
